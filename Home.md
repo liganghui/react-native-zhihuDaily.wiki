@@ -5,7 +5,7 @@
 <br/>
 
 > #### 文档导航
-* 技术选型
+* [技术选型](https://github.com/liganghui/react-native-zhihuDaily/wiki/%E6%8A%80%E6%9C%AF%E9%80%89%E5%9E%8B)
 * 目录结构
 * 应用入口
 * 全局组件
